@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-label="Eduardo Oliveira — Desenvolvedor Full-Stack Júnior">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0B0F"/>
+      <stop offset="0.55" stop-color="#131018"/>
+      <stop offset="1" stop-color="#19121C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B2C"/>
+      <stop offset="0.55" stop-color="#E93B4E"/>
+      <stop offset="1" stop-color="#C2185B"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC857"/>
+      <stop offset="0.45" stop-color="#FF6B2C"/>
+      <stop offset="1" stop-color="#C2185B"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#F4E3C1" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="960" height="330" rx="18"/>
+    </clipPath>
+    <style>
+      .pulse {
+        animation: pulseAnim 2.6s ease-in-out infinite;
+      }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="960" height="330" fill="url(#bg)"/>
+    <rect width="960" height="330" fill="url(#grid)"/>
+
+    <!-- Sunset geometry -->
+    <circle cx="790" cy="240" r="195" fill="#FF6B2C" opacity="0.08"/>
+    <circle cx="790" cy="240" r="145" fill="none" stroke="#FFC857" stroke-opacity="0.20" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="790" cy="240" r="102" fill="none" stroke="#FF6B2C" stroke-opacity="0.28" stroke-width="1.5"/>
+    <circle cx="790" cy="240" r="74" fill="url(#sun)" opacity="0.92"/>
+
+    <!-- Horizon silhouette -->
+    <path d="M0 284 C190 258 340 310 510 282 C680 254 830 295 960 270 L960 330 L0 330Z" fill="#09080C" opacity="0.92"/>
+    <path d="M0 284 C190 258 340 310 510 282 C680 254 830 295 960 270" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="960" height="5" fill="url(#accent)"/>
+
+    <!-- Top pills -->
+    <rect x="44" y="32" width="168" height="32" rx="16" fill="#18151F" stroke="#2D2638" stroke-width="1"/>
+    <circle cx="64" cy="48" r="4.5" fill="#7BD389" class="pulse"/>
+    <text x="78" y="53" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#F4E3C1">&gt; edu.profile</text>
+
+    <rect x="652" y="32" width="264" height="32" rx="16" fill="#18151F" stroke="#2D2638" stroke-width="1"/>
+    <circle cx="672" cy="48" r="4" fill="#FFC857"/>
+    <text x="686" y="53" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="12.5" font-weight="600" letter-spacing="0.6" fill="#F4E3C1">DISPONÍVEL · RN, BRASIL</text>
+
+    <!-- Main typography -->
+    <text x="44" y="138" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.8" fill="#F4E3C1">EDUARDO OLIVEIRA</text>
+    <rect x="44" y="156" width="460" height="4.5" rx="2.25" fill="url(#accent)"/>
+
+    <text x="44" y="198" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#FFC857">DESENVOLVEDOR FULL-STACK JÚNIOR</text>
+
+    <text x="44" y="234" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="15.5" fill="#C9CFD8">React &amp; Next.js  •  Python &amp; Django/DRF  •  UI/UX &amp; Motion</text>
+
+    <!-- Constellation dots -->
+    <g fill="#F4E3C1" opacity="0.55">
+      <circle cx="885" cy="86" r="2"/>
+      <circle cx="844" cy="118" r="1.8"/>
+      <circle cx="912" cy="144" r="2.2"/>
+      <circle cx="888" cy="182" r="1.6"/>
+      <circle cx="924" cy="212" r="2"/>
+    </g>
+
+    <rect x="0.75" y="0.75" width="958.5" height="328.5" rx="17.5" fill="none" stroke="#2D2638" stroke-width="1.5"/>
+  </g>
+</svg>

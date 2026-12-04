@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="146" viewBox="0 0 960 146" role="img" aria-label="Citação e rodapé de Eduardo Oliveira">
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0B0F"/>
+      <stop offset="1" stop-color="#16121C"/>
+    </linearGradient>
+    <linearGradient id="footAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6B2C"/>
+      <stop offset="0.5" stop-color="#E93B4E"/>
+      <stop offset="1" stop-color="#FFC857"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect width="960" height="146" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="960" height="146" fill="url(#footBg)"/>
+    <path d="M0 112 C220 86 420 134 650 100 C800 82 880 110 960 94 L960 146 L0 146Z" fill="#09080C" opacity="0.9"/>
+    <path d="M0 112 C220 86 420 134 650 100 C800 82 880 110 960 94" fill="none" stroke="url(#footAccent)" stroke-opacity="0.4" stroke-width="1.5"/>
+
+    <text x="480" y="54" text-anchor="middle" font-family="'Segoe UI', Georgia, serif" font-size="18" font-style="italic" fill="#F4E3C1">“Não foram os abismos que diminuíram, mas nós que crescemos.”</text>
+    <text x="480" y="82" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="13" letter-spacing="0.8" fill="#FFC857">— Fabíola Simões</text>
+    <text x="480" y="128" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#7B828F">edu.profile  •  Rio Grande do Norte, Brasil</text>
+
+    <rect x="0.75" y="0.75" width="958.5" height="144.5" rx="17.5" fill="none" stroke="#2A2433" stroke-width="1.5"/>
+  </g>
+</svg>

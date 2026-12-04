@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="50" viewBox="0 0 240 50" role="img" aria-label="E-mail">
+  <rect x="1" y="1" width="238" height="48" rx="13" fill="#16131C" stroke="#2D2638" stroke-width="1.5"/>
+  <rect x="18" y="17" width="20" height="16" rx="3.5" fill="none" stroke="#7BD389" stroke-width="1.8"/>
+  <path d="M19.5 18.5 L28 25.5 L36.5 18.5" fill="none" stroke="#7BD389" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="30.5" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" letter-spacing="0.8" fill="#F4E3C1">E-MAIL</text>
+  <path d="M204 30 L214 20 M206 20 H214 V28" fill="none" stroke="#7BD389" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

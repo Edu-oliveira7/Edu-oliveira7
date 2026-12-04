@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" aria-label="Arquitetura e Stack do dia a dia">
+  <defs>
+    <linearGradient id="stackBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E0D13"/>
+      <stop offset="1" stop-color="#16121B"/>
+    </linearGradient>
+    <linearGradient id="flowLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFC857"/>
+      <stop offset="0.5" stop-color="#FF6B2C"/>
+      <stop offset="1" stop-color="#7BD389"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="958.5" height="314.5" rx="18" fill="url(#stackBg)" stroke="#2A2433" stroke-width="1.5"/>
+  <rect x="32" y="0" width="140" height="3" rx="1.5" fill="url(#flowLine)"/>
+
+  <!-- Header -->
+  <text x="32" y="44" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" letter-spacing="1.2" fill="#FF6B2C">03 // ARQUITETURA &amp; STACK DO DIA A DIA</text>
+  <text x="928" y="44" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#8E96A3">DESIGN → INTERFACE → API → DEPLOY</text>
+
+  <!-- 2x2 Bento Grid -->
+  <!-- Q1: Design -->
+  <g transform="translate(32, 68)">
+    <rect width="438" height="104" rx="14" fill="#14121A" stroke="#282232" stroke-width="1.2"/>
+    <text x="20" y="30" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#FFC857">01. DESIGN</text>
+    <text x="418" y="30" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#8E96A3">Fluxo visual &amp; protótipo</text>
+
+    <rect x="20" y="48" width="100" height="36" rx="9" fill="#1D1926" stroke="#342B40"/>
+    <text x="70" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#F4E3C1">Figma</text>
+
+    <rect x="132" y="48" width="104" height="36" rx="9" fill="#1D1926" stroke="#342B40"/>
+    <text x="184" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#F4E3C1">UI / UX</text>
+
+    <rect x="248" y="48" width="170" height="36" rx="9" fill="#1D1926" stroke="#342B40"/>
+    <text x="333" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#C9CFD8">Design Responsivo</text>
+  </g>
+
+  <!-- Q2: Frontend & Motion -->
+  <g transform="translate(490, 68)">
+    <rect width="438" height="104" rx="14" fill="#14121A" stroke="#282232" stroke-width="1.2"/>
+    <text x="20" y="30" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#FF6B2C">02. FRONTEND &amp; MOTION</text>
+    <text x="418" y="30" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#8E96A3">Interfaces &amp; animações</text>
+
+    <rect x="20" y="48" width="76" height="36" rx="9" fill="#1D1926" stroke="#3D2926"/>
+    <text x="58" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#F4E3C1">React</text>
+
+    <rect x="104" y="48" width="84" height="36" rx="9" fill="#1D1926" stroke="#3D2926"/>
+    <text x="146" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#F4E3C1">Next.js</text>
+
+    <rect x="196" y="48" width="92" height="36" rx="9" fill="#1D1926" stroke="#3D2926"/>
+    <text x="242" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#F4E3C1">Tailwind</text>
+
+    <rect x="296" y="48" width="58" height="36" rx="9" fill="#1D1926" stroke="#342B40"/>
+    <text x="325" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#C9CFD8">Vite</text>
+
+    <rect x="362" y="48" width="58" height="36" rx="9" fill="#1D1926" stroke="#342B40"/>
+    <text x="391" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#C9CFD8">GSAP</text>
+  </g>
+
+  <!-- Q3: Backend & Dados -->
+  <g transform="translate(32, 188)">
+    <rect width="438" height="104" rx="14" fill="#14121A" stroke="#282232" stroke-width="1.2"/>
+    <text x="20" y="30" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#E93B4E">03. BACKEND &amp; DADOS</text>
+    <text x="418" y="30" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#8E96A3">APIs REST &amp; persistência</text>
+
+    <rect x="20" y="48" width="76" height="36" rx="9" fill="#1D1926" stroke="#3D2632"/>
+    <text x="58" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#F4E3C1">Python</text>
+
+    <rect x="104" y="48" width="80" height="36" rx="9" fill="#1D1926" stroke="#3D2632"/>
+    <text x="144" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#F4E3C1">Django</text>
+
+    <rect x="192" y="48" width="60" height="36" rx="9" fill="#1D1926" stroke="#3D2632"/>
+    <text x="222" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#F4E3C1">DRF</text>
+
+    <rect x="260" y="48" width="76" height="36" rx="9" fill="#1D1926" stroke="#342B40"/>
+    <text x="298" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#C9CFD8">MySQL</text>
+
+    <rect x="344" y="48" width="74" height="36" rx="9" fill="#1D1926" stroke="#342B40"/>
+    <text x="381" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#C9CFD8">JWT</text>
+  </g>
+
+  <!-- Q4: Deploy & Base -->
+  <g transform="translate(490, 188)">
+    <rect width="438" height="104" rx="14" fill="#14121A" stroke="#282232" stroke-width="1.2"/>
+    <text x="20" y="30" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="13.5" font-weight="700" fill="#7BD389">04. DEPLOY &amp; BASE WEB</text>
+    <text x="418" y="30" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="13" fill="#8E96A3">Versionamento &amp; entrega</text>
+
+    <rect x="20" y="48" width="70" height="36" rx="9" fill="#1D1926" stroke="#263B2F"/>
+    <text x="55" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#F4E3C1">Git</text>
+
+    <rect x="98" y="48" width="84" height="36" rx="9" fill="#1D1926" stroke="#263B2F"/>
+    <text x="140" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#F4E3C1">GitHub</text>
+
+    <rect x="190" y="48" width="112" height="36" rx="9" fill="#1D1926" stroke="#263B2F"/>
+    <text x="246" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#7BD389">Vercel</text>
+
+    <rect x="310" y="48" width="108" height="36" rx="9" fill="#1D1926" stroke="#342B40"/>
+    <text x="364" y="71" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#C9CFD8">JS · HTML · CSS</text>
+  </g>
+</svg>

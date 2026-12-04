@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="50" viewBox="0 0 240 50" role="img" aria-label="Portfólio">
+  <rect x="1" y="1" width="238" height="48" rx="13" fill="#16131C" stroke="#FF6B2C" stroke-width="1.5"/>
+  <circle cx="28" cy="25" r="7" fill="#FF6B2C" opacity="0.22"/>
+  <polygon points="28,18 35,31 21,31" fill="#FF6B2C"/>
+  <text x="50" y="30.5" font-family="'Cascadia Code', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" letter-spacing="0.8" fill="#F4E3C1">PORTFÓLIO</text>
+  <path d="M204 30 L214 20 M206 20 H214 V28" fill="none" stroke="#FF6B2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
